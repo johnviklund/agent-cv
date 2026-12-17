@@ -1,4 +1,4 @@
-T4 verification · engine 6c5e5b2 · writer Opus 5.5
+T4 verification · engine 8041bd4 · writer Opus 5.5
 
 - `node --test test/admin-origin.test.mjs test/review-conversations.test.mjs`: 16 passed, 0 failed (pre: 12).
 - Red: new admin-origin file failed to import (no `adminOrigin` export); review default-origin test failed against HEAD~ (2 failed).

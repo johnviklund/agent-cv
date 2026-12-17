@@ -1,7 +1,7 @@
 Command: workflow plan brush-up
 Created: 2026-10-21
-Base:    ef7b4d1
-Inputs:  .workflow/brush-up/brainstorm.md @ 3734878
+Base:    f422917
+Inputs:  .workflow/brush-up/brainstorm.md @ 5dd3fc3
 Status:  done
 
 Docs read: none in scope (no PRODUCT.md; README.md in full, USERGUIDE.md and AGENTS.md headings)
@@ -36,7 +36,7 @@ Accept:
 - [x] gitleaks over all 235+ commits → receipt shows `no leaks found` and the scanned commit count (B7)
 Verify: receipt: receipts/t1-secrets-scan.txt — commits scanned ≥ 235 · leaks 0 (pre: no receipt)
 Skills: none
-Status: done @ 5fe0bfa
+Status: done @ ca43731
 Writer: GPT-6.1 Sol
 
 ### T2 — Leak scan blocks owner email, home paths, private-file hashes and `*.proposed`; history scrubbed
@@ -51,7 +51,7 @@ Accept:
 - [x] engine checkout, default owner root → `Leak scan: 0 findings`, exit 0 (B1)
 Verify: `node --test test/check-leaks.test.mjs && node scripts/check-leaks.mjs` (pre: 3 passed · 0 findings)
 Skills: none
-Status: done @ c675f95
+Status: done @ 598a8d0
 Writer: GPT-6.1 Sol
 
 ### T3 — README for a hiring engineer, how-this-was-built doc, docs that match the repo
@@ -66,7 +66,7 @@ Accept:
 - [x] fresh clone of HEAD, `AGENT_CV_OWNER_ROOT=examples/owner npm ci && npm run check` → exit 0, receipt `receipts/t3-clean-clone.txt` (B2)
 Verify: `node --test test/maintenance-docs.test.mjs test/tracked-tree.test.mjs test/check-leaks.test.mjs` (pre: 8 passed)
 Skills: none
-Status: done @ ced78db
+Status: done @ 0539de2
 Writer: GPT-6.1 Sol
 
 ### T4 — GitHub page describes the engine; CI green on main
@@ -79,7 +79,7 @@ Accept:
 - [x] latest CI run on main at T3's pushed sha → conclusion `success` (B2)
 Verify: receipt: receipts/t4-github.txt — homepageUrl https://johnviklund.com · topics ≥ 3 · CI success (pre: no receipt)
 Skills: none
-Status: done @ 5b1be4e
+Status: done @ 94af41a
 Writer: GPT-6.1 Sol
 
 ## Coverage

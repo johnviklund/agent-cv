@@ -1,6 +1,6 @@
 # T3 receipt — John's owner config and golden snapshot
 
-Run: 2026-10-18 by the agent after approval ("all defaults": commit, no push) · engine at d4b6cce
+Run: 2026-10-18 by the agent after approval ("all defaults": commit, no push) · engine at d7d7456
 
 | Check | Result |
 |---|---|

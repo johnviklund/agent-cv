@@ -1,7 +1,7 @@
 Command: workflow plan forkable-owner-artifacts
 Created: 2026-10-19
-Base: c3d344a0c79dcfb368db6ecda7bd4ddbc3c2f6f2
-Inputs: .workflow/forkable-owner-artifacts/brainstorm.md @ 23da4d9a078faa14c10ec64e4d5aa71c896b1571
+Base: c0f673f5773ea8e7cb153b3ce266e4558cd177ed
+Inputs: .workflow/forkable-owner-artifacts/brainstorm.md @ 832fbe34be98472b3383bd1ceac6c3e60343778e
 Status: done
 
 Docs read: design.md §System, §Typography and spacing, §CTA voice and states, §Motion stance, §Notes; original forkable plan §Goal Capsule, §Decisions, §U5. PRODUCT.md absent.
@@ -40,7 +40,7 @@ Accept:
 - [x] Both owners have committed cards; the engine card is removed; npm run check performs zero Chromium launches. (B2)
 Verify: `node --test test/owner.test.mjs test/site-rendering.test.mjs test/og-image.test.mjs test/golden.test.mjs` (pre: 30 passed; new og-image file absent, Node 26 skipped its unmatched path)
 Skills: none
-Status: done @ 90cba12
+Status: done @ 0024522
 Writer: Opus 5.5
 Receipt: receipts/t1-verification.md
 
@@ -54,7 +54,7 @@ Accept:
 - [x] Real PDFs have 1–2 pages, extractable owner text, zero Type 3 fonts and zero local file paths; existing download links resolve. (B3)
 Verify: `node --test test/cv-pdf.test.mjs` (pre: 4 passed; real PDF verification added during execution)
 Skills: <home>/.codex/plugins/cache/openai-primary-runtime/pdf/26.1011.11113/skills/pdf/SKILL.md
-Status: done @ d11fca9
+Status: done @ 445b6dd
 Writer: Opus 5.5
 Receipt: receipts/t2-verification.md
 
@@ -69,7 +69,7 @@ Accept:
 - [x] For absent and other-owner config cases, dev/build/deploy/check/test/check:worker-package/golden commands generate selected-owner config; only wrangler.base.jsonc is tracked. (B5)
 Verify: `node --test test/wrangler-config.test.mjs test/contact.test.mjs test/comparison-fixtures.test.mjs test/static-contract.test.mjs test/golden.test.mjs` (pre: 28 passed; new wrangler-config file absent, Node 26 skipped its unmatched path)
 Skills: none
-Status: done @ c6a1a04
+Status: done @ 5dc58f6
 Writer: Opus 5.5
 Receipt: receipts/t3-verification.md
 
@@ -84,7 +84,7 @@ Accept:
 - [x] Default admin origin resolution rejects examples/owner, including its symlink, before any authenticated request. (B6)
 Verify: `node --test test/admin-origin.test.mjs test/review-conversations.test.mjs` (pre: 12 passed)
 Skills: none
-Status: done @ 6c5e5b2
+Status: done @ 8041bd4
 Writer: Opus 5.5
 Receipt: receipts/t4-verification.md
 
@@ -100,7 +100,7 @@ Accept:
 - [x] A disposable checkout without John's owner repo passes npm run build using Ada's empty manifests; comparison tests use explicit catalogs. (B7)
 Verify: `node --test test/repository-grounding.test.mjs test/comparison-evidence.test.mjs test/owner-manifests.test.mjs test/comparison-core.test.mjs test/owner-runtime.test.mjs` (pre: 37 passed, 1 skipped; new owner-manifests file absent, Node 26 skipped its unmatched path)
 Skills: none
-Status: done @ b739df7
+Status: done @ 3c2035f
 Writer: Opus 5.5
 Receipt: receipts/t5-verification.md
 

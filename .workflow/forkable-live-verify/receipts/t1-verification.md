@@ -1,7 +1,7 @@
 Command: workflow execute forkable-live-verify
 Created: 2026-10-20
-Base: e87e101
-Inputs: plan.md @ be08f5b
+Base: 1bc90ee
+Inputs: plan.md @ f839518
 Status: complete
 
 T1 writer: GPT-6.1 Sol, high. The live catalog and harness identify gpt-6.1-sol.

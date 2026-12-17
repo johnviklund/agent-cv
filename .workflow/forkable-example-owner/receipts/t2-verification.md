@@ -1,12 +1,12 @@
 Command: workflow execute forkable-example-owner
 Created: 2026-10-19
-Base: c6c85f7
-Inputs: .workflow/forkable-example-owner/plan.md @ e1a571b
+Base: fd81ef0
+Inputs: .workflow/forkable-example-owner/plan.md @ 9c6c85a
 Status: complete
 
 ## Current result
 Writer: GPT-6.1 Sol · high
-T2 is committed as 95eae04; private golden exceptions are ae5d654. No repository was pushed.
+T2 is committed as 34c025a; private golden exceptions are ae5d654. No repository was pushed.
 Owner approved adding target="_blank" and rel="noopener noreferrer" and updating T2's acceptance on 2026-10-19.
 The existing external-link test is unchanged. The owner approved the UI and commits on 2026-10-20.
 

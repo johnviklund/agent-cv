@@ -1,15 +1,15 @@
 Command: workflow execute forkable-live-verify
 Created: 2026-10-20
-Base: 42d4817
-Inputs: receipts/t2-deploy-handoff.md @ bb6f3f4; plan.md @ be08f5b
+Base: ccf9e3d
+Inputs: receipts/t2-deploy-handoff.md @ 53c7488; plan.md @ f839518
 Status: complete
 
 ## Approval and source
 The owner selected `1a`, approving `git push origin main` and the deployment handoff with one chat and one comparison request. The earlier push rejection is resolved by this explicit approval.
 
-- Push exited 0: origin/main advanced from e87e101 to 42d4817.
-- GitHub Actions run 39475976856 for 42d4817 completed successfully.
-- Engine commit: 42d4817131d6a33ee0da80e40baae85ef5a213cf.
+- Push exited 0: origin/main advanced from 1bc90ee to ccf9e3d.
+- GitHub Actions run 39475976856 for ccf9e3d completed successfully.
+- Engine commit: ccf9e3dc0743513399eb206ad1b4070c53398102.
 - Private-owner commit: 4ec3ba4ab53e8dc9a4d02282694bf2d14f61504a.
 - Private-owner working tree: dirty, one modified file, `data/faq.md`. Its contents were not exported.
 - Config generation for the selected private owner exited 0.

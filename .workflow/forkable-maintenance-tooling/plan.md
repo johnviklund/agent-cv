@@ -1,7 +1,7 @@
 Command: workflow plan forkable-maintenance-tooling
 Created: 2026-10-19
-Base:    e32329f
-Inputs:  .workflow/forkable-maintenance-tooling/brainstorm.md @ 6375073
+Base:    36cd366
+Inputs:  .workflow/forkable-maintenance-tooling/brainstorm.md @ eef7816
 Status:  done
 
 Docs read: none in scope (PRODUCT.md absent; DESIGN.md untouched); docs/plans/2026-10-18-1358-feat-forkable-agent-cv-plan.md §U6–U8
@@ -36,7 +36,7 @@ Accept:
 - [x] engine paths `project-reviews/x.md` and `conversation-reviews/inbox/x.md` → `git check-ignore` exits 0 for both (B6)
 Verify: `node --test test/project-review.test.mjs test/owner-manifests.test.mjs` (pre: 17 passed)
 Skills: none
-Status: done @ 7e1febe
+Status: done @ 535256b
 Writer: GPT-6.1 Sol
 
 ### T2 — Conversation packet, admin brief and comparison guards use the owner
@@ -50,7 +50,7 @@ Accept:
 - [x] `npm run golden:diff` → 0 unlisted; three new exceptions in agent-cv-private name admin/index.html, admin.js, conversation-review.js (B2)
 Verify: `node --test test/review-conversations.test.mjs test/conversation-review.test.mjs test/comparison-core.test.mjs test/owner-runtime.test.mjs test/site-rendering.test.mjs && npm run golden:diff` (pre: 43 passed, 1 skipped; golden 0 unlisted)
 Skills: none
-Status: done @ 5d296b4
+Status: done @ e984f77
 Writer: GPT-6.1 Sol
 
 ### T3 — AGENTS.md and both skills are owner-neutral and two-repo
@@ -64,7 +64,7 @@ Accept:
 - [x] AGENTS.md names `<owner root>/project-sources.json` and no longer names `config/project-sources.private.json` (B7)
 Verify: `node --test test/maintenance-docs.test.mjs test/codex-conversation-review.test.mjs test/codex-project-refresh.test.mjs` (pre: 2 passed; new maintenance-docs file absent)
 Skills: <home>/.claude/skills/agent-docs/SKILL.md
-Status: done @ 10bff27
+Status: done @ b27fa8f
 Writer: GPT-6.1 Sol
 
 ## Coverage
@@ -85,4 +85,4 @@ none
 
 ## Deviations
 - T3: two existing wording assertions change from the original owner name to owner-neutral text; assertion count stays 23. Supplementary Copilot discovery and live trigger trials unavailable; see receipts/t3-verification.md.
-- Handoff push: automatic approval review initially rejected direct default-branch pushes. User explicitly approved option 1a; engine through 0c0e523 and owner bab16db pushed successfully to origin/main.
+- Handoff push: automatic approval review initially rejected direct default-branch pushes. User explicitly approved option 1a; engine through 0ba3a01 and owner bab16db pushed successfully to origin/main.

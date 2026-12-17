@@ -1,7 +1,7 @@
 Command: workflow review forkable-maintenance-tooling
 Created: 2026-10-19
-Base:    55f333a
-Inputs:  .workflow/forkable-maintenance-tooling/plan.md @ e32329f
+Base:    5a87442
+Inputs:  .workflow/forkable-maintenance-tooling/plan.md @ 36cd366
 Status:  done
 
 ## Coverage
@@ -19,7 +19,7 @@ Independence: cross-vendor (writer GPT-6.1 Sol / OpenAI; reviewer Opus 5.5 / Ant
 ## Resolved
 | Finding | Sev | Title | Disposition | Resolved |
 |---|---|---|---|---|
-| C1-1 | P1 | John refusal test fails for every non-John owner; CI red on main | fix now | @ 539d45c (cycle 2) |
+| C1-1 | P1 | John refusal test fails for every non-John owner; CI red on main | fix now | @ 2aa3bd7 (cycle 2) |
 | C1-2 | P2 | Conversation review loads the owner after advancing the cursor | defer → TODO.md | settled (cycle 2) |
 | C1-3 | P3 | admin.js `owner: readOwner()` untested · skills cite owner.mjs with no CLI · project-review check-ignore uses process cwd | defer (stays in review.md) | settled (cycle 2) |
 
@@ -27,7 +27,7 @@ Independence: cross-vendor (writer GPT-6.1 Sol / OpenAI; reviewer Opus 5.5 / Ant
 - C1-1 class re-checked: every John-named string in test/comparison-core.test.mjs (194, 277, 357–362, 387–393) passes on the example bundle — CI runs the suite on it and reports 0 failed; the `ordinary` case names no owner. No other test canonicalizes a John string with the default owner.
 - Fix touched only test/comparison-core.test.mjs:401; src/comparison-core.js unchanged (`grep -ci john` → 0); assertions 72 → 72.
 - Mutation: dropping `JOHN` reproduces the cycle-1 failure on the example bundle (CI 39264031358, 39273500659 red; executor's worktree mutation red).
-- Local `npm run check` at 55f333a: 294 pass, 0 fail, 3 skipped. .workflow/ grep: 0 hits. Escape hatches added: 0.
+- Local `npm run check` at 5a87442: 294 pass, 0 fail, 3 skipped. .workflow/ grep: 0 hits. Escape hatches added: 0.
 - No new findings.
 
 ## Pre-existing / environmental
@@ -38,4 +38,4 @@ Independence: cross-vendor (writer GPT-6.1 Sol / OpenAI; reviewer Opus 5.5 / Ant
 Patch needed: 1 P1 (C1-1) fix now · 1 P2 deferred to TODO.md · 3 P3 kept here. Everything else meets its acceptance lines and every new guard was shown failing once.
 
 ## Cycle 2 verdict
-Ship as-is. C1-1 fixed @ 539d45c and CI green on main; C1-2 goes to TODO.md at wrap; C1-3 stays here. 0 P0 · 0 P1 · 0 P2 · 0 P3 new.
+Ship as-is. C1-1 fixed @ 2aa3bd7 and CI green on main; C1-2 goes to TODO.md at wrap; C1-3 stays here. 0 P0 · 0 P1 · 0 P2 · 0 P3 new.

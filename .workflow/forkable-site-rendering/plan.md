@@ -1,7 +1,7 @@
 Command: workflow plan forkable-site-rendering
 Created: 2026-10-18
-Base: 7e923462686a794061dbbdcfb23f3988fb080d9b
-Inputs: .workflow/forkable-site-rendering/brainstorm.md @ 7e923462686a794061dbbdcfb23f3988fb080d9b
+Base: 3f8a86208d1c153af820a06a51dda736df805e5c
+Inputs: .workflow/forkable-site-rendering/brainstorm.md @ 3f8a86208d1c153af820a06a51dda736df805e5c
 Status: done
 
 Docs read: design.md §§System, Typography and spacing, CTA voice and states, Motion stance, Notes; AGENTS.md; Run A wrap. PRODUCT.md and MEMORY.md absent.
@@ -36,7 +36,7 @@ Accept:
 - [x] Prompt exceptions are rejected; unapproved prose changes fail; exact technical exceptions retain raw differences and reviewed diffs. (B1)
 Verify: `node --test test/golden.test.mjs` (pre: 5 passed)
 Skills: none
-Status: done @ 9aa0df6
+Status: done @ 4a0dbf8
 Writer: Opus 5.5
 
 ### T2 — Use owner identity throughout Worker behaviour
@@ -49,7 +49,7 @@ Accept:
 - [x] Configured aliases return 308 preserving path/query; canonical and local hosts do not redirect; John's existing Workers alias remains supported. (B2)
 Verify: `node --test test/owner-runtime.test.mjs && node --test test/chat-core.test.mjs test/comparison-core.test.mjs test/worker.test.mjs` (pre: new file; existing tests 75 passed, 1 skipped)
 Skills: none
-Status: done @ e262441
+Status: done @ 7bab3ad
 Writer: Opus 5.5
 
 ### T3 — Render the home page from validated structured content
@@ -62,7 +62,7 @@ Accept:
 - [x] Rendered home JSON-LD matches its generated CSP hash; navigation, labels, IDs and data attributes retain existing controller contracts. (B3)
 Verify: `node --test test/site-rendering.test.mjs && node --test test/owner.test.mjs` (pre: new file; owner tests 7 passed)
 Skills: none
-Status: done @ 04f3a25
+Status: done @ ba69a40
 Writer: Opus 5.5
 
 ### T4 — Render the remaining pages and discovery resources
@@ -75,7 +75,7 @@ Accept:
 - [x] Public output includes four approved Markdown files and excludes six private sources, deploy settings, admin secrets and operator notes. (B4)
 Verify: `node --test test/site-rendering.test.mjs && node --test test/static-contract.test.mjs` (pre: new file; static tests 12 passed)
 Skills: <home>/.codex/skills/agent-docs/SKILL.md
-Status: done @ 7a9f61a
+Status: done @ 4513046
 Writer: Opus 5.5
 
 ### T5 — Read browser identity from the rendered document
@@ -87,7 +87,7 @@ Accept:
 - [x] Four WebMCP names and schemas stay identical; comparison tool description names the selected owner and preserves its data-sharing disclosure. (B5)
 Verify: `node --test test/browser-owner.test.mjs && node --test test/comparison-view-model.test.mjs test/webmcp.test.mjs` (pre: new file; existing tests 22 passed)
 Skills: none
-Status: done @ 355f653
+Status: done @ 8d687e9
 Writer: Opus 5.5
 
 ### T6 — Serve and verify the generated site
@@ -100,7 +100,7 @@ Accept:
 - [x] Golden verification accepts only recorded technical differences; browser receipts show unchanged desktop/mobile appearance and working chat, comparison and application flows. (B1, B6)
 Verify: `npm run check && npm run build && npm run golden:diff` (pre: check 224 passed, 1 skipped; build passed; golden empty)
 Skills: <home>/.codex/skills/agent-docs/SKILL.md, <home>/.codex/skills/.system/skill-creator/SKILL.md
-Status: done @ 161c9db
+Status: done @ 4f1e3f3
 Writer: Opus 5.5
 
 ## Coverage

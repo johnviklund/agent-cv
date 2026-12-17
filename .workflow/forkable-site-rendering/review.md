@@ -1,7 +1,7 @@
 Command: workflow review forkable-site-rendering
 Created: 2026-10-19
-Base: 1552a265f02d62ff17231ffac334069f256b14ae
-Inputs: plan.md @ 7e923462686a794061dbbdcfb23f3988fb080d9b
+Base: 3a2e98aefa461836ace24f3666fc8097f118d10d
+Inputs: plan.md @ 3f8a86208d1c153af820a06a51dda736df805e5c
 Status: done
 
 ## Coverage
@@ -25,8 +25,8 @@ Evidence: receipts/c1-review.md; existing receipts/t6-verification.md and screen
 ## Resolved
 | Finding | Sev | Title | Disposition | Resolved |
 |---|---|---|---|---|
-| C1-1 | P1 | Reject empty prose blocks before rendering | fix now | @ 65a0eaa (cycle 2) |
-| C1-2 | P1 | Golden tests do not enforce the exception path | fix now | @ 0cec7b1 (cycle 2) |
+| C1-1 | P1 | Reject empty prose blocks before rendering | fix now | @ d4e7540 (cycle 2) |
+| C1-2 | P1 | Golden tests do not enforce the exception path | fix now | @ 5906875 (cycle 2) |
 
 ## Pre-existing / environmental
 MEMORY.md and PRODUCT.md are absent. Reviewer exam classes checked; neither finding repeats a listed class.

@@ -1,7 +1,7 @@
 Command: workflow execute brush-up
 Created: 2026-10-21
-Base: c675f95
-Inputs: .workflow/brush-up/plan.md @ ef7b4d1
+Base: 598a8d0
+Inputs: .workflow/brush-up/plan.md @ f422917
 Status: complete
 
 Owner response: approved, 1a.

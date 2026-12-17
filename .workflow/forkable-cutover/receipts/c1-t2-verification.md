@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base: 648a24d
-Inputs: .workflow/forkable-cutover/patch_plan.md @ 40dd85d
+Base: 0c97f88
+Inputs: .workflow/forkable-cutover/patch_plan.md @ 951e3ab
 Status: complete
 
 C1-T2 replaces real employer and role literals in four test files. Nested evidence now uses Example Motors, Regional platform rollout, and fictional rollout text. The PDF fixture uses Sample Co.

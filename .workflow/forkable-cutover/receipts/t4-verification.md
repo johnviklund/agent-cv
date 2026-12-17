@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    d859042
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    430bbf0
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 Reuse: existing GRACE fixture, loadOwner and renderSite. No new runtime helper.

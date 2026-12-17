@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    87fedf0
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    13a3da4
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 T1 scope approved with 1a on 2026-10-20. Runner: agent after approval. Risk: cheap. Run from <home>/agent-cv.

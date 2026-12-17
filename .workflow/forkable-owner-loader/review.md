@@ -1,7 +1,7 @@
 Command: workflow review forkable-owner-loader
 Created: 2026-10-18
-Base: 78a28de
-Inputs: patch_plan.md @ 17687d3
+Base: d4563e2
+Inputs: patch_plan.md @ 1a2d603
 Status: done
 
 ## Coverage
@@ -20,9 +20,9 @@ Independence: cross-vendor; Opus 5.5 wrote the fixes, GPT-6 Astra reviewed them,
 ## Resolved
 | Finding | Sev | Title | Disposition | Resolved |
 |---|---|---|---|---|
-| C1-1 | P0 | Missing snapshot path deletes working directory | fix now | @ 0923a8e (cycle 2) |
-| C1-2 | P1 | Inherited names bypass schema validation | fix now | @ 1969b9b (cycle 2) |
-| C1-3 | P1 | Example refusal checks spelling instead of directory | fix now | @ 94d61d2 (cycle 2) |
+| C1-1 | P0 | Missing snapshot path deletes working directory | fix now | @ bc306dc (cycle 2) |
+| C1-2 | P1 | Inherited names bypass schema validation | fix now | @ 2c33d4a (cycle 2) |
+| C1-3 | P1 | Example refusal checks spelling instead of directory | fix now | @ c109852 (cycle 2) |
 
 ## Cycle 2 findings
 None. The review covers the fix diff and all entry paths for the three finding classes.

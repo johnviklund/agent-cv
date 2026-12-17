@@ -1,7 +1,7 @@
 Command: workflow plan forkable-owner-loader (brief derived from the approved docs plan, U0 + U1)
 Created: 2026-10-18
-Base:    a0ec9b9
-Inputs:  docs/plans/2026-10-18-1358-feat-forkable-agent-cv-plan.md @ a0ec9b9
+Base:    0432fba
+Inputs:  docs/plans/2026-10-18-1358-feat-forkable-agent-cv-plan.md @ 0432fba
 Status:  done
 
 Docs read: none in scope (no UI or product wording changes)

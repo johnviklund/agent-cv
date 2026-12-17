@@ -1,10 +1,10 @@
 Command: workflow execute brush-up
 Created: 2026-10-21
-Base: c675f95
-Inputs: .workflow/brush-up/plan.md @ ef7b4d1
+Base: 598a8d0
+Inputs: .workflow/brush-up/plan.md @ f422917
 Status: complete
 
-T3 copy approved by the owner with 1a; see t3-copy-approval.txt. Commit: ced78db.
+T3 copy approved by the owner with 1a; see t3-copy-approval.txt. Commit: 0539de2.
 README puts the demo and four design decisions before the architecture and fork guide.
 The new guide explains workflow records, memory, worklog, local skills and data boundaries.
 No website page, route or owner content changes.

@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    30caf65
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    6175fb5
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 T2 removes the tracked owner sources, generated public resources, retired bootstrap, migrated documents and obsolete QA artifacts. Private canonical sources remain in the owner repo. Generated public output stays on disk and is ignored.

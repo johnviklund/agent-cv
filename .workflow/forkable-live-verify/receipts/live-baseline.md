@@ -1,6 +1,6 @@
 Command: live-check --get-only
 Created: 2026-10-20T18:09:27.527Z
-Base: e87e101
+Base: 1bc90ee
 Inputs: local build/site and live HTTP responses
 Status: complete
 

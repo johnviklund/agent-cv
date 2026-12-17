@@ -1,6 +1,6 @@
 # T5 verification — owner manifests
 
-Commit: b739df7 (private f2bdbf7, before the engine deletion) · Writer: Opus 5.5 · 2026-10-19
+Commit: 3c2035f (private f2bdbf7, before the engine deletion) · Writer: Opus 5.5 · 2026-10-19
 
 | Check | Result |
 |---|---|

@@ -10,5 +10,5 @@ Local gh repo fork/create help confirms upstream/origin behavior and private --s
 Mutation: none, documentation/mechanical ticket.
 Reuse: extended existing maintenance-docs test; no helper or runtime code added.
 Existing assertions: unchanged. Older bootstrap/data-boundary sections and John-specific descriptions remain for forkable-cutover.
-Prior push approval resolved: owner approved seven T1–T3 commits; origin/main is 799e681; CI run 39385569110 passed.
+Prior push approval resolved: owner approved seven T1–T3 commits; origin/main is badb02d; CI run 39385569110 passed.
 Logs: /tmp/forkable-setup-t4-{baseline,red,green,check}.log

@@ -1,7 +1,7 @@
 Command: workflow execute forkable-live-verify
 Created: 2026-10-20
-Base: 4122e58
-Inputs: plan.md @ 6614dd1
+Base: c25ff87
+Inputs: plan.md @ 14c3872
 Status: complete
 
 ## T3 result

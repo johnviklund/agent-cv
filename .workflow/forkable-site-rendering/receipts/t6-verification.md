@@ -1,6 +1,6 @@
 # T6 verification
 
-Checked on 2026-10-19 against the uncommitted T6 tree on top of f9af39f.
+Checked on 2026-10-19 against the uncommitted T6 tree on top of 519d2fa.
 
 - `npm run check`: 247 tests, 246 passed, 1 skipped; static checks passed for 10 pages.
 - `npm run build`: exit 0, including the Wrangler dry-run with `assets.directory` `./build/site`.

@@ -4,8 +4,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-21 · brush-up · public repo scrubbed, documented and verified before the CV links it · GPT-6.1 Sol
 - Full-history secrets scan recorded; leak scan now blocks owner email, home paths, private-file hashes and `*.proposed`; README and how-this-was-built doc rewritten for a hiring engineer; GitHub description, homepage and topics set.
 - Clean clone on the example owner passes `npm run check`; CI green on main.
-- Commits: 5fe0bfa c675f95 ced78db 5b1be4e
-- Review: ship as-is @ 7232e7c
+- Commits: ca43731 598a8d0 0539de2 94af41a
+- Review: ship as-is @ 33b3541
 - Run: 4 tickets · 2 sessions · 1 review cycles · 2 deviations · 0 findings overturned
 - Seats: 0 none · 2 GPT-6.1 Sol · 3 GPT-6.1 Sol · 4 Claude Opus 5.5
 - Skills: workflow@unversioned
@@ -14,8 +14,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-21 · forkable-live-verify · live johnviklund.com proven after deploying from the cutover engine and private owner repo · Opus 5.5
 - Read-only live check script (sha, PDF, health, chat, compare, admin 401s) ships in the run folder; deploy guard now scans only deploy inputs.
 - Deployed version c082c445 at 100% and verified live; patch cycle added the missing owner.json guard case.
-- Commits: bb6f3f4 baff4c1 f1311ed 9c8ee13
-- Review: ship as-is @ 6e32468
+- Commits: 53c7488 1d8c555 ea1fb98 1f63d61
+- Review: ship as-is @ 23f6ce5
 - Run: 4 tickets · 5 sessions · 2 review cycles · 1 deviations · 0 findings overturned
 - Seats: 0 none · 2 none · 3 GPT-6.1 Sol · 4 Opus 5.5
 - Skills: workflow@unversioned
@@ -24,8 +24,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-20 · forkable-cutover · the engine tree drops John's sources, docs and test literals; leak check scans every tracked file · Opus 5.5
 - John's public sources and generated files left the engine for the private owner repo; tests, docs and skills run on Ada Example; a clean clone checks green and John's golden diff is unchanged.
 - Patch cycle pinned the leak check's credit-line exceptions to exact text and replaced real employer fixtures with fictional ones.
-- Commits: 70887fd 129f4c7 cbce676 d859042 636f2d9 a652048 a7f2a86 009ab1f 648a24d
-- Review: ship as-is @ 6f83574
+- Commits: 32cd860 b653e32 872eb57 430bbf0 1fe6a8f dfd945c 2dee721 0f9d6cd 0c97f88
+- Review: ship as-is @ 8ab03ae
 - Run: 7 tickets · 7 sessions · 2 review cycles · 5 deviations · 0 findings overturned
 - Seats: 0 none · 2 GPT-6.1 Sol · 3 GPT-6.1 Sol · 4 Opus 5.5 · 4 Sonnet 5.5 (cycle 2 fallback)
 - Skills: workflow@unversioned
@@ -34,8 +34,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-20 · forkable-setup · `npm run setup` creates a fork's owner folder, archive and secrets, and deploy refuses example content · Opus 5.5
 - Setup creates the owner directories, configures the archive and admin secret, and keeps retry state; deploy refuses Ada's text and og-image; docs guide forks end to end.
 - Patch cycle made a failed cloud step list every remaining retry and the cause.
-- Commits: a61c3ab ed23bc1 fae8fe6 55ac8cb d48f63b 136c1f3
-- Review: ship as-is @ 4872ec6
+- Commits: 2908c18 98fefff 74909d9 b1b61c8 dccb9ce 1f31496
+- Review: ship as-is @ 1374c40
 - Run: 4 tickets · 3 sessions · 2 review cycles · 0 deviations · 0 findings overturned
 - Seats: 0 none · 2 Opus 5.5 · 3 GPT-6.1 Sol · 4 GPT-6 Astra
 - Skills: workflow@unversioned
@@ -44,8 +44,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-20 · forkable-example-owner · Ada's example owner builds the engine in CI and every page credits Agent CV · Opus 5.5
 - Public sources now sync from the owner root; CI builds Ada, scans output for John and fails on a trace; each page footer links to Agent CV.
 - Three patch cycles fixed the repository sync, evidence builder and project review still using engine `data/`, and untested default scan folders.
-- Commits: 023e92f 95eae04 28d4fc6 150b701 83fbf99 882b97c b16b8bd dc7a942
-- Review: ship as-is @ 4cf2630
+- Commits: 9c6c69c 34c025a 0c03d92 6273cb9 0987696 6760a6f f277398 3610752
+- Review: ship as-is @ 5d2f803
 - Run: 4 tickets · 6 sessions · 3 review cycles · 6 deviations · 0 findings overturned
 - Seats: 0 none · 2 Opus 5.5 · 3 GPT-6.1 Sol · 4 Opus 5.5
 - Skills: workflow@unversioned
@@ -54,8 +54,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-19 · forkable-owner-artifacts · social card, CV PDF, Wrangler config, admin origin and manifests come from the owner · Opus 5.5
 - Card and PDF build from owner.json; Wrangler config and the repository and evidence manifests are generated from or read at the owner root.
 - Patch cycle fixed admin setup using another owner's config and config formatting that altered owner variable strings.
-- Commits: 90cba12 d11fca9 6c5e5b2 c6a1a04 b739df7 1ae2871 59faacd
-- Review: ship as-is @ e94df1f
+- Commits: 0024522 445b6dd 8041bd4 5dc58f6 3c2035f cc08bb1 3cf4975
+- Review: ship as-is @ b4f776f
 - Run: 5 tickets · 4 sessions · 2 review cycles · 12 deviations · 0 findings overturned
 - Seats: 0 none · 2 Opus 5.5 · 3 Opus 5.5 · 4 GPT-6.1 Sol
 - Skills: workflow@unversioned
@@ -64,8 +64,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-19 · forkable-site-rendering · site pages, discovery files and browser copy render from owner content · Opus 5.5
 - Worker prompts, redirects and browser labels read the selected owner; every page and discovery file builds from site.json into build/site.
 - Golden diff accepts only recorded technical exceptions; cycle 1 closed empty-block validation and exact-path exceptions.
-- Commits: 9aa0df6 e262441 04f3a25 7a9f61a 355f653 161c9db 65a0eaa 0cec7b1
-- Review: ship as-is @ 1552a26
+- Commits: 4a0dbf8 7bab3ad ba69a40 4513046 8d687e9 4f1e3f3 d4e7540 5906875
+- Review: ship as-is @ 3a2e98a
 - Run: 6 tickets · 5 sessions · 2 review cycles · 6 deviations · 0 findings overturned
 - Seats: 0 GPT-6 Astra · 2 GPT-6 Astra · 3 Opus 5.5 · 4 GPT-6 Astra
 - Skills: workflow@unversioned
@@ -74,8 +74,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-18 · forkable-owner-loader · owner config loader and golden snapshot for the forkable Agent CV · Opus 5.5
 - Golden snapshot capture/diff, owner schemas + validator + loader, `sync:owner` writes the owner module.
 - Patch cycle fixed unsafe capture paths, inherited-name validation and example-owner deploy refusal.
-- Commits: f3d40da ccba344 26365ea 0a92f92 0923a8e 1969b9b 94d61d2
-- Review: ship as-is @ 78a28de
+- Commits: 4e8c231 c538a81 9bfd670 c3829d8 bc306dc 2c33d4a c109852
+- Review: ship as-is @ d4563e2
 - Run: 4 tickets · 3 sessions · 2 review cycles · 5 deviations · 0 findings overturned
 - Seats: 0 none · 2 Opus 5.5 · 3 Opus 5.5 · 4 GPT-6 Astra
 - Skills: workflow@unversioned
@@ -84,8 +84,8 @@ Rolling index of recent work; git is the source of truth.
 ## 2026-10-19 · forkable-maintenance-tooling · review scripts, admin brief, GitHub sync agent, refusal guards and skills use the selected owner · Opus 5.5
 - Project review, conversation packet and brief name the owner; refusal guards drop John literals; AGENTS.md and both skills describe the two-repo flow.
 - Patch cycle fixed a John-literal refusal test that was red on CI's example-owner bundle.
-- Commits: 7e1febe 5d296b4 bab16db 10bff27 539d45c
-- Review: ship as-is @ 7024e58
+- Commits: 535256b e984f77 bab16db b27fa8f 2aa3bd7
+- Review: ship as-is @ 9995299
 - Run: 4 tickets · 2 sessions · 2 review cycles · 2 deviations · 0 findings overturned
 - Seats: 0 none · 2 GPT-6.1 Sol · 3 Opus 5.5 · 4 GPT-6.1 Sol
 - Skills: workflow@unversioned

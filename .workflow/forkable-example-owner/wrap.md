@@ -1,21 +1,21 @@
 Command: workflow wrap forkable-example-owner
 Created: 2026-10-20
-Base:    83bd48d
-Inputs:  .workflow/forkable-example-owner/review.md @ 83bd48d
+Base:    9a5cde5
+Inputs:  .workflow/forkable-example-owner/review.md @ 9a5cde5
 Status:  done
 
 # forkable-example-owner — summary
 
-Outcome: the engine now builds from the selected owner's root. Ada's example owner builds complete in CI, `npm run check` scans her output for any trace of John and fails if one appears, and every page footer credits Agent CV. John's published bytes are unchanged apart from ten accepted footer exceptions. Review: three cycles, ship as-is @ 4cf2630 (cross-vendor: writer GPT-6.1 Sol, reviewer Opus 5.5).
+Outcome: the engine now builds from the selected owner's root. Ada's example owner builds complete in CI, `npm run check` scans her output for any trace of John and fails if one appears, and every page footer credits Agent CV. John's published bytes are unchanged apart from ten accepted footer exceptions. Review: three cycles, ship as-is @ 5d2f803 (cross-vendor: writer GPT-6.1 Sol, reviewer Opus 5.5).
 
 ## Shipped
-- T1 source bundles built from the selected owner: 023e92f
-- T2 footer credit on every page: 95eae04
-- T3 Ada CI build and leak scanner: 28d4fc6 (+ privacy-fixture fix 150b701)
-- T4 pushes and CI read: 83fbf99, receipts/t4-push-ci.md
-- Patch C1-T1 repository sync and CV PDF back on owner data: 882b97c
-- Patch C1-T2 leak scanner default folders: b16b8bd
-- Patch C2-T1 evidence builder and project review read owner data: dc7a942
+- T1 source bundles built from the selected owner: 9c6c69c
+- T2 footer credit on every page: 34c025a
+- T3 Ada CI build and leak scanner: 0c03d92 (+ privacy-fixture fix 6273cb9)
+- T4 pushes and CI read: 0987696, receipts/t4-push-ci.md
+- Patch C1-T1 repository sync and CV PDF back on owner data: 6760a6f
+- Patch C1-T2 leak scanner default folders: f277398
+- Patch C2-T1 evidence builder and project review read owner data: 3610752
 
 ## Deferred
 - C2-2 default-folders test depends on cwd (P3) and C2-3 PDF path untested without Chromium (P3): stay in review.md.

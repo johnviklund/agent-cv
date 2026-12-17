@@ -1,7 +1,7 @@
 Command: workflow execute forkable-maintenance-tooling
 Created: 2026-10-19
-Base: 7e1febe
-Inputs: .workflow/forkable-maintenance-tooling/plan.md @ e32329f
+Base: 535256b
+Inputs: .workflow/forkable-maintenance-tooling/plan.md @ 36cd366
 Status: complete
 
 T2 reuses loadOwner, readOwner and htmlAttributes. All packet and brief callers were found with rg and updated; no new helper.

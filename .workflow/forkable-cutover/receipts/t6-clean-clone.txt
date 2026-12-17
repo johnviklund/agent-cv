@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    a652048
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    dfd945c
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 Clone: /tmp/agent-cv-cutover-clean-_c4mvvka/engine

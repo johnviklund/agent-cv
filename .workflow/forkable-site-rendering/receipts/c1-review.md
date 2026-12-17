@@ -1,6 +1,6 @@
 # Cycle 1 review evidence
 
-Reviewed 0835333 on 2026-10-19. Writer Opus 5.5; reviewer GPT-6 Astra.
+Reviewed ae69348 on 2026-10-19. Writer Opus 5.5; reviewer GPT-6 Astra.
 
 ## Verification
 - `npm run build`: exit 0, includes `npm run check`; 247 tests, 246 passed, 1 skipped; static checks pass for ten pages; Wrangler dry-run and package check pass.
@@ -27,7 +27,7 @@ console.log(renderSite({ owner, site })['about/index.html'].match(/<undefined>.*
 Observed `<undefined>undefined</undefined>`, with no validation error. Shared consumers are About, CV and each Privacy section.
 
 ## C1-2 mutation
-Detached worktree at 0835333, bootstrapped safe data, generated owner module; no committed mutations.
+Detached worktree at ae69348, bootstrapped safe data, generated owner module; no committed mutations.
 For each mutation, restore scripts/golden.mjs, change only the named predicate, then run `node --test test/golden.test.mjs`:
 - Delete `entry.path === path &&`: exit 0, all seven tests pass.
 - Delete `entry.before === before &&`: exit 1, exact-record test fails.

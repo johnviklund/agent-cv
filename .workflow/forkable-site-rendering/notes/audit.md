@@ -1,6 +1,6 @@
 # Read-only planning audit dispositions
 
-Opus 5.5 audited the master plan against 7e92346. Main-session source reads verified these findings before incorporating them.
+Opus 5.5 audited the master plan against 3f8a862. Main-session source reads verified these findings before incorporating them.
 
 - CI uses bootstrap data and the example owner. T2–T4 must update examples/owner/site.json whenever its schema changes. T6 parameterizes identity-sensitive tests and updates CI output checks. Full fictional Markdown, evidence and leak-free builds remain in C/D; B must not claim Ada's mixed-source CI build is deployable.
 - The inline JSON-LD hash and PDF route in public/_headers must be generated. T3 tests contextual escaping, including hostile email and analytics attributes. T4 derives the PDF route from the slug. For John, preserve JSON-LD bytes where possible; list an exact corresponding CSP-hash change if reviewed template whitespace changes them.

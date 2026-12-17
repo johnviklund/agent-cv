@@ -1,4 +1,4 @@
-T2 verification · engine d11fca9 · writer Opus 5.5
+T2 verification · engine 445b6dd · writer Opus 5.5
 
 - John print HTML parity: buildCvPrintHtml(data/cv.md) before (wrangler email) and after (owner.json) both sha256 f762b6b25c683cf8af7fc4a8e2d4f4c8075a3b4191a9b510175f6f4f82893ed6.
 - John PDF: `npm run build:site && npm run build:cv-pdf` → build/site/john-viklund-cv.pdf, 2 pages, 79 KB; `pdftotext -layout` output identical to the pre-change PDF (cmp exit 0); Title "John Viklund — CV"; pdffonts: 3 embedded fonts, none Type 3.

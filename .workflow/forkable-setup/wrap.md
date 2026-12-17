@@ -1,18 +1,18 @@
 Command: workflow wrap forkable-setup
 Created: 2026-10-20
-Base:    4872ec6
-Inputs:  review.md @ 4872ec6
+Base:    1374c40
+Inputs:  review.md @ 1374c40
 Status:  done
 
 ## Outcome
 `npm run setup` now takes a fork from the example owner to a configured owner folder: it creates the owner directories, sets up the archive and admin secret, and keeps its state when a cloud step fails. `deploy` refuses example-owner text and Ada's og-image bytes. The setup guide and maintenance docs cover the whole path. Review: cross-vendor, ship as-is after 2 cycles.
 
 ## Shipped
-- T1 setup creates owner directories @ a61c3ab
-- T2 archive and secrets during setup @ ed23bc1
-- T3 deploy refuses example owner content @ fae8fe6
-- T4 docs for forks @ 55ac8cb
-- C1-T1 retry message lists every remaining retry and cause @ d48f63b (test) · 136c1f3 (fix)
+- T1 setup creates owner directories @ 2908c18
+- T2 archive and secrets during setup @ 98fefff
+- T3 deploy refuses example owner content @ 74909d9
+- T4 docs for forks @ b1b61c8
+- C1-T1 retry message lists every remaining retry and cause @ dccb9ce (test) · 1f31496 (fix)
 
 ## Deferred (stay in review.md, all P3)
 - setup schema read uses `root`, not `engineRoot`

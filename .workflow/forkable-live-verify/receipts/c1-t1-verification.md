@@ -1,7 +1,7 @@
 Command: workflow execute forkable-live-verify
 Created: 2026-10-20
-Base:    9c8ee13
-Inputs:  .workflow/forkable-live-verify/patch_plan.md @ 5c84e80
+Base:    1f63d61
+Inputs:  .workflow/forkable-live-verify/patch_plan.md @ 1e5b2bf
 Status:  complete
 
 ## C1-T1 proof
@@ -13,5 +13,5 @@ Status:  complete
 - Restored the production script in that worktree, selected `AGENT_CV_OWNER_ROOT=examples/owner`, ran `npm run sync:owner` and `npm run sync:data`, then the targeted test: all exit 0, 15 passed.
 - No worktree commits; worktree removed. Main scripts/sync-owner.mjs remains untouched.
 - Baseline and final `npm run check`: exit 0, 326 passed, 2 skipped, 0 failed; static checks passed for 10 pages. Sandbox test workers failed at file level, so both passing full runs and detailed targeted/mutation results used approved execution outside the sandbox.
-- `git diff --check`: exit 0. Patch commit `9c8ee13` adds only two test lines. No runtime, packaging, UI or live deployment changes.
+- `git diff --check`: exit 0. Patch commit `1f63d61` adds only two test lines. No runtime, packaging, UI or live deployment changes.
 - Detailed logs stay outside Git at `/tmp/forkable-live-verify-{baseline-full,final-check,targeted,mutant,example}.log`.

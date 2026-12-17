@@ -1,14 +1,14 @@
 Command: workflow wrap forkable-site-rendering
 Created: 2026-10-19
-Base: 1552a265f02d62ff17231ffac334069f256b14ae
-Inputs: review.md @ 1552a265f02d62ff17231ffac334069f256b14ae
+Base: 3a2e98aefa461836ace24f3666fc8097f118d10d
+Inputs: review.md @ 3a2e98aefa461836ace24f3666fc8097f118d10d
 Status: done
 
 ## Outcome
 Pages, discovery files, Worker prompts and browser copy now come from the owner's `site.json` and identity, built into `build/site`. John's published output is proven unchanged by the golden diff, with nine recorded technical exceptions. Live deployment and owner-driven PDF/OG content stay out of scope.
 
 ## Shipped
-T1 9aa0df6 · T2 e262441 · T3 04f3a25 · T4 7a9f61a · T5 355f653 · T6 161c9db · C1-T1 65a0eaa (red 6c7dc2b) · C1-T2 0cec7b1
+T1 4a0dbf8 · T2 7bab3ad · T3 ba69a40 · T4 4513046 · T5 8d687e9 · T6 4f1e3f3 · C1-T1 d4e7540 (red 3593336) · C1-T2 5906875
 
 ## Review
 Ship as-is after 2 cycles; cycle 1 P1s C1-1 and C1-2 were fixed. Cross-vendor: writer Opus 5.5, reviewer GPT-6 Astra.

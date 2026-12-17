@@ -1,5 +1,5 @@
 T1 B6 check, 2026-10-20
-Base: fb5a20a plus T1 scripts/setup.mjs, test/setup.test.mjs and package.json
+Base: d3ff68c plus T1 scripts/setup.mjs, test/setup.test.mjs and package.json
 Clean detached worktree: /tmp/agent-cv-forkable-setup-check
 Dependencies: symlink to engine node_modules; no ignored data copied.
 Command: npm run setup -- --name 'Grace Hopper' --slug grace-hopper --domain grace.example --skip-cloud --target /tmp/agent-cv-forkable-setup-owner

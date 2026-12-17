@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    307f073
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    79b9e85
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 Approval: owner replied "1a, 2a" on 2026-10-20; T1 scope and T2 count correction approved.

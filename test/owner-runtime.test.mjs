@@ -16,7 +16,7 @@ import { ADA, ELISE, GRACE } from "./fixtures/owners.mjs";
 const digest = (text) => `sha256:${createHash("sha256").update(text).digest("hex")}`;
 const ROLES = [{ title: "Platform Lead", description: "- Build agent systems\n- Run evaluations" }];
 
-// Recorded from the pre-owner prompt builders at 9aa0df6.
+// Recorded from the pre-owner prompt builders at 4a0dbf8.
 const FROZEN_COMPARISON = "sha256:f92b959495d4379a5b0848d308906d293e4f0bf46b90b42b4ced4859f26f0aca";
 
 test("owner prompts name Ada and preserve the comparison contract", () => {

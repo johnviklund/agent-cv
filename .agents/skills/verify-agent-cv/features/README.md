@@ -20,4 +20,4 @@ User-facing features of the site and how to prove each one with `scripts/control
 - [ask-chat](ask-chat.md) — the home-page question box and conversation
 - [compare-roles](compare-roles.md) — the side-by-side role comparison workspace
 
-Last maintained: 2026-10-20 @ a5d5f0f
+Last maintained: 2026-10-20 @ 3731615

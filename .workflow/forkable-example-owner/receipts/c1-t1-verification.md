@@ -1,16 +1,16 @@
 Command: workflow execute forkable-example-owner
 Created: 2026-10-20
-Base:    882b97c
-Inputs:  .workflow/forkable-example-owner/patch_plan.md @ 8971fcf
+Base:    6760a6f
+Inputs:  .workflow/forkable-example-owner/patch_plan.md @ ad4e733
 Status:  complete
 
 ## C1-T1
 - Writer: GPT-6.1 Sol. Thread configured to xhigh for the contract lane; next ticket requires high.
 - Reuse search found `loadOwner()` already returns the resolved owner root. The sync function already receives `ownerRoot`. No helper added.
 - Baseline `npm run check`: exit 0, 300 passed, 3 skipped. Initial sandbox run failed because Node subprocesses returned EPERM; permitted execution passed.
-- Red checkpoint b518c28: focused owner-manifests and sync-public-data tests exited 1, 8 passed and 2 failed. The new regression read Ada's old placeholder instead of the fetched heading. Relevant production files are unchanged from 8971fcf at this checkpoint.
-- Documentation red checkpoint 2f96f27: updated maintenance-docs assertion failed against pre-fix instructions in an isolated tracked-source checkout. The old assertion required `currently engine data/` and contradicted the ticket.
-- Fix 882b97c changes only the two scripts and three documentation files. No test files changed.
+- Red checkpoint 214eb10: focused owner-manifests and sync-public-data tests exited 1, 8 passed and 2 failed. The new regression read Ada's old placeholder instead of the fetched heading. Relevant production files are unchanged from ad4e733 at this checkpoint.
+- Documentation red checkpoint 75d9638: updated maintenance-docs assertion failed against pre-fix instructions in an isolated tracked-source checkout. The old assertion required `currently engine data/` and contradicted the ticket.
+- Fix 6760a6f changes only the two scripts and three documentation files. No test files changed.
 - Focused owner-manifests, sync-public-data, cv-pdf, codex-project-refresh: 17 passed, 1 skipped, exit 0. Final `npm run check`: 301 passed, 3 skipped, exit 0; 10 static pages passed.
 - Mutation: reverting only the repository writer to `engineRoot` made the new round-trip test fail, exit 1. Restored immediately.
 - Path inspection: neither affected script contains `resolve(root, "data"` or `resolve(engineRoot, "data"`; PDF main uses the root returned by `loadOwner()`.
@@ -22,6 +22,6 @@ Status:  complete
 - Noticed: the conversation-review skill has the same obsolete source-path prose; deferred outside C1-T1.
 
 ## Push and CI
-- Engine main pushed from 91249b4 to 418ac00caa1c34d3008ecc7b98bd09acf2db0c67. Private owner repo untouched.
+- Engine main pushed from 0564fd5 to ec5b6a1f18d2463a859e1e80e00a41241e1a94d0. Private owner repo untouched.
 - GitHub Actions run 39343714064 completed with conclusion `success` on that SHA: https://github.com/johnviklund/agent-cv/actions/runs/39343714064.
 - C1-T2 remains todo; fresh execute session at high effort, then review. No deployment performed.

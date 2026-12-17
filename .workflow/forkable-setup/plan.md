@@ -1,7 +1,7 @@
 Command: workflow plan forkable-setup
 Created: 2026-10-20
-Base:    eb6247a
-Inputs:  .workflow/forkable-setup/brainstorm.md @ f116aed
+Base:    837a00c
+Inputs:  .workflow/forkable-setup/brainstorm.md @ 6499b26
 Status:  done
 
 Docs read: none in scope (PRODUCT.md, DESIGN.md absent)
@@ -41,7 +41,7 @@ Accept:
 - [x] real `npm run setup -- ... --skip-cloud` into a temp dir, then `AGENT_CV_OWNER_ROOT=<it> npm run check` in a clean worktree → exit 0 (B6)
 Verify: `node --test test/setup.test.mjs` (pre: new file); B6 receipt: receipts/t1-b6-check.txt — check exit 0
 Skills: none
-Status: done @ a61c3ab
+Status: done @ 2908c18
 Writer: GPT-6.1 Sol
 
 ### T2 — setup creates the archive namespace and sets both secrets
@@ -56,7 +56,7 @@ Accept:
 - [x] kv output without an id → exit 1 naming the kv step; `archiveNamespaceId` stays Ada's placeholder (B5)
 Verify: `node --test test/setup.test.mjs test/setup-admin.test.mjs` (pre: new file · setup-admin 6 passed)
 Skills: none
-Status: done @ ed23bc1
+Status: done @ 98fefff
 Writer: GPT-6.1 Sol
 
 ### T3 — deploy refuses an owner whose content is still Ada's
@@ -70,7 +70,7 @@ Accept:
 - [x] owner with no "Ada Example" and its own og-image → deploy sync succeeds, slug returned (B7)
 Verify: `node --test test/sync-owner.test.mjs` (pre: 6 passed)
 Skills: none
-Status: done @ fae8fe6
+Status: done @ 74909d9
 Writer: GPT-6.1 Sol
 
 ### T4 — README and USERGUIDE walk a fork through setup to deploy
@@ -83,7 +83,7 @@ Accept:
 - [x] README "Run it locally", "Create your own Agent CV", and those two USERGUIDE sections contain no `bootstrap:data` (B8)
 Verify: `node --test test/maintenance-docs.test.mjs` (pre: 1 passed)
 Skills: <home>/.claude/skills/plain/SKILL.md
-Status: done @ 55ac8cb
+Status: done @ b1b61c8
 Writer: GPT-6.1 Sol
 
 ## Coverage

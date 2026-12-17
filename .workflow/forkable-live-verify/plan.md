@@ -1,7 +1,7 @@
 Command: workflow plan forkable-live-verify
 Created: 2026-10-20
-Base:    6614dd1
-Inputs:  .workflow/forkable-live-verify/brainstorm.md @ 90434e2
+Base:    14c3872
+Inputs:  .workflow/forkable-live-verify/brainstorm.md @ a9e07dd
 Status:  done
 
 Docs read: none in scope (no PRODUCT.md/DESIGN.md user surface changes; AGENTS.md §Verification, §Data boundaries, §Generated resources)
@@ -21,7 +21,7 @@ Decisions: 1a (approve T1, T2 as listed) · re-plan 2026-10-20 after T2 prefligh
 | F7 | Reuse: `loadOwner` (scripts/owner.mjs:98) gives `site.origin` + `slug`; `countPdfPages` (scripts/cv-pdf.mjs:121); `normalizeComparisonRequest`/`validateComparisonResult` (comparison-contract.js:369,387). SSE parser: `site/assets/stream.js` exports only text-level helpers, no event types → none reusable | Script imports these; writes only a ~10-line SSE type reader |
 | F8 | Brief D4 says "`scripts/`"; engine `scripts/` is generic tracked engine code, and `check-leaks.mjs` skips `.workflow/` (line 23) | Script lives in the run folder: `.workflow/forkable-live-verify/scripts/live-check.mjs`; no engine file changes |
 | F9 | `node --test` (npm test) skips dot folders (checked) | A `_test.mjs` beside the script stays out of `npm test` and CI |
-| F11 | The deploy guard (scripts/sync-owner.mjs:25-40, from fae8fe6) walks the whole owner root except `.git`; the only hit in `agent-cv-private` is `docs/plans/2026-10-18-1358-feat-forkable-agent-cv-plan.md` | The guard over-reaches: docs never deploy. Its origin plan (forkable-setup F5) aimed it at `owner.json`, `site.json`, `data/`, the social image |
+| F11 | The deploy guard (scripts/sync-owner.mjs:25-40, from 74909d9) walks the whole owner root except `.git`; the only hit in `agent-cv-private` is `docs/plans/2026-10-18-1358-feat-forkable-agent-cv-plan.md` | The guard over-reaches: docs never deploy. Its origin plan (forkable-setup F5) aimed it at `owner.json`, `site.json`, `data/`, the social image |
 | F12 | What a deploy reads from the owner root: `owner.json`, `site.json` (owner.mjs:104-105), `data/*` (sync-public-data.mjs:25, build-site.mjs:58, build-cv-pdf.mjs:54), `assets/og-image.png` (build-site.mjs:52), `comparison-evidence.json` (build-comparison-evidence.mjs:83), `repositories.json` (sync-github-repositories.mjs:18). Not read: `docs/`, `README.md`, `AGENTS.md`, `golden/`, `conversation-reviews/` | T3 scans exactly these deploy inputs (the four files plus `data/` and `assets/` recursively); a missing one is skipped. Reuse: none found, the walk is the only copy |
 | F13 | `agent-cv-private` has an uncommitted change to `data/faq.md` (contents not read); deploy builds from the working tree | T2 would ship content the owner has not committed; T2 now requires a clean private tree and records its sha |
 | F10 | `wrangler whoami` is logged in; `/usr/bin/chromium` exists for `build:cv-pdf`; deploy refuses the example owner (scripts/owner.mjs:100) | T2 needs no human credential step |
@@ -40,7 +40,7 @@ Accept:
 - [x] `--get-only` sends no POST (receipt lists every request: 8 GETs, 0 POSTs)
 Verify: `node --test .workflow/forkable-live-verify/scripts/live-check_test.mjs && node .workflow/forkable-live-verify/scripts/live-check.mjs --get-only --out .workflow/forkable-live-verify/receipts/live-baseline.md` (pre: new file)
 Skills: none
-Status: done @ bb6f3f4
+Status: done @ 53c7488
 Writer: GPT-6.1 Sol
 
 ### T3 — deploy guard scans only deploy inputs
@@ -55,7 +55,7 @@ Accept:
 - [x] USERGUIDE.md step 4 says the refusal covers deploy inputs: `grep -c "owner.json, site.json, data/" USERGUIDE.md` → 1
 Verify: `node --test test/sync-owner.test.mjs && AGENT_CV_OWNER_ROOT=../agent-cv-private npm run sync:owner -- --deploy` (pre: 10 passed; sync exit 1 naming docs/plans/2026-10-18-1358-feat-forkable-agent-cv-plan.md)
 Skills: none
-Status: done @ baff4c1
+Status: done @ 1d8c555
 Writer: GPT-6.1 Sol
 
 ### T2 — deploy from the cutover engine and verify live
@@ -71,7 +71,7 @@ Accept:
 - [x] compare: 200 and `validateComparisonResult` passes with the live `/evidence.json` digest; 2 roles in result (B6)
 Verify: receipt: receipts/live-verification.md — deploy exit 0 · version match · 4/4 sha · pdf ok · health ok · ask completed · compare valid · admin 401 ×2 (pre: no receipt)
 Skills: none
-Status: done @ f1311ed
+Status: done @ ea1fb98
 Writer: GPT-6.1 Sol
 Handoff receipt: receipts/t2-deploy-handoff-v2.md; owner approved 1a on 2026-10-20, including push and full T2 scope. The original approval ended at the failed preflight; this is fresh approval.
 

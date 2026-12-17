@@ -1,6 +1,6 @@
 Command: live-check full
 Created: 2026-10-20T21:20:56.416Z
-Base: 5b83471
+Base: 4adec8a
 Inputs: local build/site and live HTTP responses
 Status: complete
 
@@ -43,13 +43,13 @@ POST /api/compare
 
 ## Deployment proof
 - Approval: owner selected 1a on 2026-10-20 for git push origin main and receipts/t2-deploy-handoff-v2.md, including one chat, one comparison and conditional rollback.
-- Push exited 0; origin/main advanced from 4122e58 to 5b83471. The previous automatic push rejection is resolved by this explicit approval.
-- Deployed engine: 5b83471b1f0c83c57855d94b036479d36a674b30.
+- Push exited 0; origin/main advanced from c25ff87 to 4adec8a. The previous automatic push rejection is resolved by this explicit approval.
+- Deployed engine: 4adec8ae338113d4ded3ef87c9ebe0560a2edd63.
 - Private owner: 15ad8df9c57ed51629b5dec15b71bcc52f7fcac6. git status --porcelain was empty before the dry run, immediately before deploy and after verification. The commit matched the approved source at both preflight checks.
 - Step 1 deployment status exited 0: previous Version ID 833d10d6-aa9d-4277-a7b5-8dbff3625ed6 at 100%.
 - Dry run: sync:owner --deploy exited 0 and copied 6 private files; npm run build exited 0. Checks: 326 tests passed, 2 skipped, 0 failed; static checks passed for 10 pages; Worker dry-run packaging passed.
 - npm run deploy exited 0. It generated a 2-page PDF and reported Version ID c082c445-1592-4901-954f-50d7f8ad6b1e.
 - Step 4 deployment status exited 0: c082c445-1592-4901-954f-50d7f8ad6b1e at 100%, matching deploy output and different from the previous version.
 - Full live-check command exited 0. The literal HTTP, checksum, SSE and comparison results appear above. Exactly 1 chat POST and 1 comparison POST ran; no paid retry or rollback ran.
-- GitHub Actions run 39499453520 for engine commit 5b83471 completed successfully: https://github.com/johnviklund/agent-cv/actions/runs/39499453520.
+- GitHub Actions run 39499453520 for engine commit 4adec8a completed successfully: https://github.com/johnviklund/agent-cv/actions/runs/39499453520.
 - Raw logs and clean-source checks stay outside Git under /tmp/forkable-live-verify-t2-v2/. No transcript or private source bundle was committed.

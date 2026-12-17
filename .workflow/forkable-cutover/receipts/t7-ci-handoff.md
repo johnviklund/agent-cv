@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    b866f04
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    44824a9
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 Scope: push this engine checkout's local main to origin/main, including T1–T6 implementation and workflow receipts; inspect the CI run for that pushed SHA. No deployment or owner-content edits.

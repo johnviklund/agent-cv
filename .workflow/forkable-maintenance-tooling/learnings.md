@@ -1,6 +1,6 @@
 Command: workflow review forkable-maintenance-tooling
 Created: 2026-10-19
-Base:    8a30e36
+Base:    1e56120
 Inputs:  none
 Status:  done
 

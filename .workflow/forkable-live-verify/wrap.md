@@ -1,20 +1,20 @@
 Command: workflow wrap forkable-live-verify
 Created: 2026-10-21
-Base:    6e32468
-Inputs:  .workflow/forkable-live-verify/review.md @ 6e32468
+Base:    23f6ce5
+Inputs:  .workflow/forkable-live-verify/review.md @ 23f6ce5
 Status:  done
 
 ## Outcome
 The live site johnviklund.com was redeployed from the cutover engine plus the private owner repo and proven working: Worker version c082c445 at 100% (not the old 833d10d6), four discovery files and the PDF byte-equal to the local build, health OK, chat stream completed, role comparison valid, admin routes 401. A prefactor narrowed the deploy example-content guard to real deploy inputs after the first deploy preflight failed on historical docs.
 
 ## Shipped
-- T1 read-only live-check script + baseline @ bb6f3f4
-- T3 deploy guard scans only deploy inputs @ baff4c1
-- T2 deploy and live verification @ f1311ed
-- C1-T1 owner.json guard test (review C1-1) @ 9c8ee13
+- T1 read-only live-check script + baseline @ 53c7488
+- T3 deploy guard scans only deploy inputs @ 1d8c555
+- T2 deploy and live verification @ ea1fb98
+- C1-T1 owner.json guard test (review C1-1) @ 1f63d61
 
 ## Review
-Cross-vendor (writer GPT-6.1 Sol, reviewer Opus 5.5). 2 cycles; ship as-is @ 6e32468. C1-1 (P1) fixed; C1-2 (P3, allowlist literal inside loop) deferred and stays in review.md.
+Cross-vendor (writer GPT-6.1 Sol, reviewer Opus 5.5). 2 cycles; ship as-is @ 23f6ce5. C1-1 (P1) fixed; C1-2 (P3, allowlist literal inside loop) deferred and stays in review.md.
 
 ## Deferred
 C1-2 P3 only (stays in review.md). No TODO changes. Product docs: no PRODUCT/DESIGN/ROADMAP exist; design.md no changes; USERGUIDE step 4 updated in T3. Feature map: no feature changed.

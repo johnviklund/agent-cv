@@ -1,14 +1,14 @@
 Command: workflow review brush-up
 Created: 2026-10-21
-Base:    6c334e6
-Inputs:  .workflow/brush-up/plan.md @ ef7b4d1
+Base:    fc7122f
+Inputs:  .workflow/brush-up/plan.md @ f422917
 Status:  done
 
 ## Coverage
 - [x] T1 — acceptance 1/1 · receipts/t1-secrets-scan.txt: gitleaks v8.30.1, checksum matched, 337 commits scanned, 0 leaks after an exact 29-finding baseline of public Cloudflare beacon tokens
 - [x] T2 — acceptance 5/5 tested and passing · test/check-leaks.test.mjs:15 runs every fixture row through the no-argument CLI; real-owner run `node scripts/check-leaks.mjs` → 0 findings, exit 0, with the owner email set and 6 private data files present
-- [x] T3 — acceptance 5/5 · test/maintenance-docs.test.mjs:8,21 · test/tracked-tree.test.mjs:10 · receipts/t3-clean-clone.txt at ced78db exit 0 · copy approval in receipts/t3-copy-approval.txt
-- [x] T4 — acceptance 2/2 · live `gh repo view`: description without the owner's name, homepage https://johnviklund.com, 4 topics; `gh run list` main @ 6c334e6 success
+- [x] T3 — acceptance 5/5 · test/maintenance-docs.test.mjs:8,21 · test/tracked-tree.test.mjs:10 · receipts/t3-clean-clone.txt at 0539de2 exit 0 · copy approval in receipts/t3-copy-approval.txt
+- [x] T4 — acceptance 2/2 · live `gh repo view`: description without the owner's name, homepage https://johnviklund.com, 4 topics; `gh run list` main @ fc7122f success
 - [x] B1…B8 delivered · Outcome observed on GitHub via `gh api repos/johnviklund/agent-cv/readme` (sha 733b852 = HEAD:README.md) and live `gh repo view`; no site UI changed, so verify-agent-cv was not needed · out of scope untouched
 - [x] Independent B1 check: sha256 prefixes of all 21 historical versions of the owner's private files (owner repo `git log --all`), 12 and 8 hex → 0 hits in tracked files; owner email → 0 hits; Linux and macOS home-directory paths → 0 hits outside test fixtures
 - [x] .workflow/ dependency check — 8 hits, none reads `.workflow/`: scripts/check-leaks.mjs:46 is the existing name-rule exemption (F4), the rest are test fixture paths and the doc-content assertion

@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    636f2d9
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    1fe6a8f
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 Reuse: existing maintenance-docs tests and verify-agent-cv control CLI. The two maintenance skills already point to canonical owner paths; no change needed there.

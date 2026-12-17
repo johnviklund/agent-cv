@@ -1,7 +1,7 @@
 Command: workflow plan forkable-example-owner
 Created: 2026-10-19
-Base:    e1a571b
-Inputs:  .workflow/forkable-example-owner/brainstorm.md @ 7c1c018
+Base:    9c6c85a
+Inputs:  .workflow/forkable-example-owner/brainstorm.md @ e8d0138
 Status:  done
 
 Docs read: design.md §System (footer Ft2: inline credits and links) · PRODUCT.md absent
@@ -39,7 +39,7 @@ Accept:
 - [x] John's root, after the four files are copied → `npm run golden:diff` exits 0 with no unlisted line (B2)
 Verify: `node --test test/sync-public-data.test.mjs test/sync-owner.test.mjs test/comparison-evidence.test.mjs && npm run golden:diff` (pre: new file; golden:diff exit 0)
 Skills: none
-Status: done @ 023e92f
+Status: done @ 9c6c69c
 Writer: GPT-6.1 Sol
 
 ### T2 — every page credits Agent CV
@@ -52,7 +52,7 @@ Accept:
 - [x] John's root → `npm run golden:diff` exits 0, with exactly 10 accepted footer exceptions (B5, D6)
 Verify: `node --test test/site-rendering.test.mjs && npm run golden:diff` (pre: 15 passed; golden:diff exit 0)
 Skills: none
-Status: done @ 95eae04
+Status: done @ 34c025a
 Writer: GPT-6.1 Sol
 
 ### T3 — CI builds Ada and fails on any trace of John
@@ -67,7 +67,7 @@ Accept:
 - [x] `deploy` refusal tests in `test/owner.test.mjs` → 7 passed, unchanged (B8)
 Verify: `node --test test/check-leaks.test.mjs test/ci-workflow.test.mjs test/owner.test.mjs` (pre: new file; owner.test 7 passed)
 Skills: none
-Status: done @ 28d4fc6
+Status: done @ 0c03d92
 Writer: GPT-6.1 Sol
 
 ### T4 — push both repos and read CI
@@ -78,7 +78,7 @@ Accept:
 - [x] receipt shows both pushed shas, `agent-cv-private` diff names no `faq.md`, and the CI run on the engine sha is `success` (B7)
 Verify: receipt: receipts/t4-push-ci.md — CI conclusion success · faq.md absent (pre: no receipt)
 Skills: none
-Status: done @ 83fbf99
+Status: done @ 0987696
 Writer: GPT-6.1 Sol
 
 ## Coverage
@@ -102,4 +102,4 @@ design.md — no changes (the credit fits Ft2 "inline credits and links") · PRO
 - T2: two existing identity assertions strip only UPSTREAM_URL before checking for owner leaks; their patterns remain unchanged. Assertion count 56 to 58 includes two new footer-test assertions.
 - T2: owner approved adding target="_blank" and rel="noopener noreferrer" to the acceptance tag. Existing external-link assertions remain unchanged.
 - T3: added yaml@2.9.1 as a pinned dev dependency to parse CI configuration. Reused buildSite's file lister for scanning; no existing assertions changed.
-- T4 CI correction 150b701: the privacy test reads Ada's owner data instead of ignored engine copies. Assertions remain 58; clean-checkout Ada build and John check pass.
+- T4 CI correction 6273cb9: the privacy test reads Ada's owner data instead of ignored engine copies. Assertions remain 58; clean-checkout Ada build and John check pass.

@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    cf0a5fe
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    1da75b1
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
 T3 changes tests only. GRACE replaces the personal identity fixture, with a fictional domain, three hosts, archive namespace, email, worker name and the same variable fields. Existing ADA and ELISE fixtures stay available.

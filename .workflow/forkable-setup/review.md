@@ -1,7 +1,7 @@
 Command: workflow review forkable-setup
 Created: 2026-10-20
-Base:    4872ec6
-Inputs:  .workflow/forkable-setup/plan.md @ eb6247a
+Base:    1374c40
+Inputs:  .workflow/forkable-setup/plan.md @ 837a00c
 Status:  done
 
 ## Coverage
@@ -19,8 +19,8 @@ Independence: cross-vendor. Cycle 1: writer GPT-6.1 Sol / reviewer Opus 5.5. Cyc
 ## Resolved
 | Finding | Sev | Title | Disposition | Resolved |
 |---|---|---|---|---|
-| C1 retry message | P2 | Later cloud steps missing from retries | fix now | @ 136c1f3 (cycle 2) |
-| C1 cause | P3 | Underlying step cause omitted | fixed with C1-T1 | @ 136c1f3 (cycle 2) |
+| C1 retry message | P2 | Later cloud steps missing from retries | fix now | @ 1f31496 (cycle 2) |
+| C1 cause | P3 | Underlying step cause omitted | fixed with C1-T1 | @ 1f31496 (cycle 2) |
 
 ## Cycle 1 findings
 ### P3 — schema read from the module root, not `engineRoot`

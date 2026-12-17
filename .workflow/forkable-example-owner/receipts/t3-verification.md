@@ -1,12 +1,12 @@
 Command: workflow execute forkable-example-owner
 Created: 2026-10-20
-Base: 28d4fc6
-Inputs: .workflow/forkable-example-owner/plan.md @ e1a571b
+Base: 0c03d92
+Inputs: .workflow/forkable-example-owner/plan.md @ 9c6c85a
 Status: complete
 
 ## T3 result
 Writer: GPT-6.1 Sol · high
-Commit: 28d4fc6. CI explicitly builds examples/owner. check scans build/site, public and src/data after generating them.
+Commit: 0c03d92. CI explicitly builds examples/owner. check scans build/site, public and src/data after generating them.
 The CLI scans only when the selected owner resolves to examples/owner; other owner roots print skipped.
 The scanner removes the shared upstream URL before case-insensitive matching of john or viklund. Findings name files and make the CLI exit 1.
 

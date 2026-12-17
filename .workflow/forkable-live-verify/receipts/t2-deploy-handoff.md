@@ -1,7 +1,7 @@
 Command: workflow execute forkable-live-verify
 Created: 2026-10-20
-Base: bb6f3f4
-Inputs: plan.md @ be08f5b; receipts/t1-verification.md @ e87e101
+Base: 53c7488
+Inputs: plan.md @ f839518; receipts/t1-verification.md @ 1bc90ee
 Status: complete
 
 ## Approval scope
@@ -10,7 +10,7 @@ The earlier automatic push rejection is resolved. Push succeeded; the approved p
 Deploy the current cutover engine plus `../agent-cv-private` to Worker `john-viklund-agent-cv`, serving `https://johnviklund.com`. Then run the prepared live check once, including one chat POST and one comparison POST. These consume one request from each monthly cap. Do not retry a paid request without new approval. Read neither admin tokens nor authenticated exports.
 
 ## Preflight already completed
-T1 is committed at bb6f3f4. The read-only live baseline passed. `npm run build` exited 0 with all checks and Worker dry-run packaging passing. No live deployment or paid request ran. Full logs stay in `/tmp/forkable-live-verify-build.log`.
+T1 is committed at 53c7488. The read-only live baseline passed. `npm run build` exited 0 with all checks and Worker dry-run packaging passing. No live deployment or paid request ran. Full logs stay in `/tmp/forkable-live-verify-build.log`.
 
 ## Commands after approval
 Run in `<home>/agent-cv`, stopping on any failure. Export the owner root for every command below.

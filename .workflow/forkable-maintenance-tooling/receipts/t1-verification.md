@@ -1,7 +1,7 @@
 Command: workflow execute forkable-maintenance-tooling
 Created: 2026-10-19
-Base: 96cd840
-Inputs: .workflow/forkable-maintenance-tooling/plan.md @ e32329f
+Base: 23a79d4
+Inputs: .workflow/forkable-maintenance-tooling/plan.md @ 36cd366
 Status: complete
 
 T1 uses loadOwner and resolveOwnerRoot. Search found the existing helpers and two render callers; no new helper.

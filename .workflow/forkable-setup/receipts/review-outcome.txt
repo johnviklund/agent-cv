@@ -1,4 +1,4 @@
-Review outcome probe, 2026-10-20, HEAD b230b3a
+Review outcome probe, 2026-10-20, HEAD 688da3f
 --- real CLI, B1
 Created owner directory /tmp/tmp.7yPTJTrERy/owner.
 Set AGENT_CV_OWNER_ROOT to this directory.

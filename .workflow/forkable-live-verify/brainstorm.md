@@ -1,6 +1,6 @@
 Command: workflow brainstorm forkable-live-verify
 Created: 2026-10-20
-Base:    90434e2
+Base:    a9e07dd
 Inputs:  none
 Status:  done
 

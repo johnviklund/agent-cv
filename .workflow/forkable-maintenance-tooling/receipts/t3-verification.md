@@ -1,7 +1,7 @@
 Command: workflow execute forkable-maintenance-tooling
 Created: 2026-10-19
-Base: 5d296b4
-Inputs: .workflow/forkable-maintenance-tooling/plan.md @ e32329f
+Base: e984f77
+Inputs: .workflow/forkable-maintenance-tooling/plan.md @ 36cd366
 Status: complete
 
 T3 applies agent-docs from the plan's path, which resolves to the installed skill. Reuses existing shipping and privacy rules; no helper introduced.

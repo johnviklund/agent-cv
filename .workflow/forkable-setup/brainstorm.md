@@ -1,6 +1,6 @@
 Command: workflow brainstorm forkable-setup
 Created: 2026-10-20
-Base:    f116aed
+Base:    6499b26
 Inputs:  none
 Status:  done
 

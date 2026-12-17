@@ -1,7 +1,7 @@
 Command: workflow plan forkable-cutover
 Created: 2026-10-20
-Base:    fafec6c
-Inputs:  .workflow/forkable-cutover/brainstorm.md @ 2df6469
+Base:    f759ef3
+Inputs:  .workflow/forkable-cutover/brainstorm.md @ 33042d0
 Status:  done
 
 Docs read: none in scope (PRODUCT.md, DESIGN.md absent; design.md is rewritten by T5, not a product guard)
@@ -13,7 +13,7 @@ Split declined by human: 2026-10-20
 ## Findings
 | # | What is true | What it changes |
 |---|---|---|
-| F1 | Precondition D2 shipped (forkable-setup wrapped @ fafec6c). `bootstrap:data` remains in package.json:21, the `check` list, AGENTS.md:27, USERGUIDE.md:56,82,109-117. AGENTS.md already says "the owner" elsewhere | T2 deletes script, test and package entries; T5 edits AGENTS.md:23,27 and USERGUIDE |
+| F1 | Precondition D2 shipped (forkable-setup wrapped @ f759ef3). `bootstrap:data` remains in package.json:21, the `check` list, AGENTS.md:27, USERGUIDE.md:56,82,109-117. AGENTS.md already says "the owner" elsewhere | T2 deletes script, test and package entries; T5 edits AGENTS.md:23,27 and USERGUIDE |
 | F2 | 181 John lines across 25 test files (brief said ~230); worker.test.mjs is 1,334 lines | T3/T4 swap literals; no prefactor, the structure does not change |
 | F3 | Tests read engine `data/`: cv-pdf.test:28,78,104 · repository-grounding.test:15 · codex-project-refresh.test:14; execute's full check also found owner-manifests.test:27 copying dynamically assembled engine paths | T2 uses selected owner paths; owner-manifests uses its existing explicit Ada fixture |
 | F4 | comparison-fixtures.test:38 and static-contract.test:74 read `docs/webmcp-challenge-submission.md`; README:39-51 is the WebMCP section linking it | T2 drops the doc assertions with the doc; T5 drops the README section |
@@ -40,7 +40,7 @@ Accept:
 - [x] `data/faq.md` still uncommitted; `git status -sb` shows `main...origin/main` with no ahead count (B6)
 Verify: receipt: receipts/t1-private-repo.txt — commit sha · 3 docs + AGENTS.md · faq.md ` M` · ahead 0 (pre: no receipt)
 Skills: none
-Status: done @ 70887fd
+Status: done @ 32cd860
 Writer: GPT-6.1 Sol
 
 ### T2 — the engine tree drops John's sources, outputs and bootstrap
@@ -55,7 +55,7 @@ Accept:
 - [x] `AGENT_CV_OWNER_ROOT=../agent-cv-private npm run golden:diff` → exit 0, the same 19 accepted exceptions, nothing else (B5)
 Verify: `node --test test/tracked-tree.test.mjs test/cv-pdf.test.mjs test/repository-grounding.test.mjs test/codex-project-refresh.test.mjs test/comparison-fixtures.test.mjs test/static-contract.test.mjs` (pre: 27 pass, 1 skipped · tracked-tree new file)
 Skills: none
-Status: done @ 129f4c7
+Status: done @ b653e32
 Writer: GPT-6.1 Sol
 
 ### T3 — Worker, deploy, site and PDF tests run on Ada and a fictional owner
@@ -68,7 +68,7 @@ Accept:
 - [x] Verify passes with `AGENT_CV_OWNER_ROOT=examples/owner` and with the sibling: 0 failures both (B4)
 Verify: `node --test test/worker.test.mjs test/wrangler-config.test.mjs test/owner-runtime.test.mjs test/chat-core.test.mjs test/contact.test.mjs test/setup-admin.test.mjs test/browser-owner.test.mjs test/og-image.test.mjs test/site-rendering.test.mjs test/golden.test.mjs test/cv-pdf.test.mjs` (pre: 120 pass, 2 skipped)
 Skills: none
-Status: done @ cbce676
+Status: done @ 872eb57
 Writer: GPT-6.1 Sol
 
 ### T4 — maintenance and comparison tests carry no John
@@ -81,7 +81,7 @@ Accept:
 - [x] `AGENT_CV_OWNER_ROOT=examples/owner npm run check` and sibling `npm test` → 0 failures (B4)
 Verify: `node --test test/project-review.test.mjs test/repository-grounding.test.mjs test/review-conversations.test.mjs test/conversation-review.test.mjs test/comparison-*.test.mjs test/webmcp.test.mjs test/static-contract.test.mjs test/maintenance-docs.test.mjs test/sync-public-data.test.mjs test/check-leaks.test.mjs && ! git grep -qiE 'john|viklund' -- test` (pre: 136 pass, 1 skipped · grep rc=1)
 Skills: none
-Status: done @ d859042
+Status: done @ 430bbf0
 Writer: GPT-6.1 Sol
 
 ### T5 — engine docs, skills and memory speak of "the owner"
@@ -95,7 +95,7 @@ Accept:
 - [x] verify-agent-cv recipes ask "What does Ada do?"-style owner-neutral questions and still run (B7)
 Verify: `node --test test/maintenance-docs.test.mjs test/codex-project-refresh.test.mjs test/codex-conversation-review.test.mjs && ! git grep -qiE 'until U8|bootstrap:data|examples/private-data' -- AGENTS.md README.md USERGUIDE.md .agents design.md memory` (pre: 4 pass · grep rc=1)
 Skills: .agents/skills/verify-agent-cv/SKILL.md
-Status: done @ 636f2d9
+Status: done @ 1fe6a8f
 Writer: GPT-6.1 Sol
 
 ### T6 — the leak check scans the tracked tree and a clean clone builds as Ada
@@ -110,7 +110,7 @@ Accept:
 - [x] `git clone` of HEAD to a temp dir, `npm ci`, `npm run check` → exit 0, `Leak scan: 0 findings` (B8)
 Verify: `node --test test/check-leaks.test.mjs && node scripts/check-leaks.mjs`; receipt: receipts/t6-clean-clone.txt — check exit 0 (pre: 2 pass · CLI skipped)
 Skills: none
-Status: done @ a652048
+Status: done @ dfd945c
 Writer: GPT-6.1 Sol
 
 ### T7 — push the engine and read CI on the example owner
@@ -121,7 +121,7 @@ Accept:
 - [x] CI run for the pushed sha → conclusion `success`, log shows `Leak scan: 0 findings` (B4, B8)
 Verify: receipt: receipts/t7-ci.txt — sha · run id · success (pre: no receipt)
 Skills: none
-Status: done @ a7f2a86
+Status: done @ 2dee721
 Writer: GPT-6.1 Sol
 
 ## Coverage

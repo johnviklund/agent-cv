@@ -1,6 +1,6 @@
 # T3 verification — generated Wrangler config
 
-Commit: c6a1a04 · Writer: Opus 5.5 · 2026-10-19
+Commit: 5dc58f6 · Writer: Opus 5.5 · 2026-10-19
 
 | Check | Result |
 |---|---|

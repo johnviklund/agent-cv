@@ -1,12 +1,12 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    a7f2a86
-Inputs:  .workflow/forkable-cutover/plan.md @ fafec6c
+Base:    2dee721
+Inputs:  .workflow/forkable-cutover/plan.md @ f759ef3
 Status:  complete
 
-Approval: owner replied "1a approved" to pushing main at a7f2a86 and verifying CI, without deployment.
-Push: git push origin main; exit 0; remote advanced 87fedf0..a7f2a86.
-Pushed SHA: a7f2a86107f7015b2f7f17be162df59a63bb90d3
+Approval: owner replied "1a approved" to pushing main at 2dee721 and verifying CI, without deployment.
+Push: git push origin main; exit 0; remote advanced 13a3da4..2dee721.
+Pushed SHA: 2dee7212a86685b5c088bc63ce49faf43607519e
 CI run: 39446308069
 URL: https://github.com/johnviklund/agent-cv/actions/runs/39446308069
 Conclusion: success; status completed.

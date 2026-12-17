@@ -1,7 +1,7 @@
 Command: workflow review forkable-owner-artifacts
 Created: 2026-10-19
-Base: ef638b7fede8e8c3b9bf025c6f8e399f2db0979f
-Inputs: plan.md @ c3d344a0c79dcfb368db6ecda7bd4ddbc3c2f6f2
+Base: 4fc96dc8eee73ac470a3a9a0cf44426b48b89136
+Inputs: plan.md @ c0f673f5773ea8e7cb153b3ce266e4558cd177ed
 Status: done
 
 Docs read: design.md §System, §Typography and spacing, §CTA voice and states, §Motion stance, §Notes; PRODUCT.md absent.
@@ -23,8 +23,8 @@ Evidence: receipts/review-cycle-1.md. Writer deviations/receipts were checked af
 ## Resolved
 | Finding | Sev | Title | Disposition | Resolved |
 |---|---|---|---|---|
-| C1-1 | P1 | Admin setup can configure the wrong owner's Worker | fix now | @ 1ae2871 (cycle 2) |
-| C1-2 | P1 | Config formatting changes owner variable strings | fix now | @ 59faacd (cycle 2) |
+| C1-1 | P1 | Admin setup can configure the wrong owner's Worker | fix now | @ cc08bb1 (cycle 2) |
+| C1-2 | P1 | Config formatting changes owner variable strings | fix now | @ 3cf4975 (cycle 2) |
 
 ## Deferred findings
 ### P3 — C1-3: README describes removed config files

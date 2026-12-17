@@ -1,12 +1,12 @@
 Command: workflow review forkable-live-verify
 Created: 2026-10-20
-Base:    6e32468
-Inputs:  .workflow/forkable-live-verify/plan.md @ 6614dd1
+Base:    23f6ce5
+Inputs:  .workflow/forkable-live-verify/plan.md @ 14c3872
 Status:  done
 
 ## Coverage
 - [x] T1 — acceptance 5/5: self-test 6/6 pass (live-check_test.mjs), receipts/live-baseline.md (8 GETs, 0 POSTs)
-- [x] T3 — acceptance 5/5 tested and passing (test/sync-owner.test.mjs 15/15; `grep -c` USERGUIDE → 1); C1-1 fixed @ 9c8ee13
+- [x] T3 — acceptance 5/5 tested and passing (test/sync-owner.test.mjs 15/15; `grep -c` USERGUIDE → 1); C1-1 fixed @ 1f63d61
 - [x] T2 — acceptance 5/5 in receipts/live-verification.md (deploy exit 0, c082c445 at 100% ≠ 833d10d6, 4/4 sha + PDF sha, health, ask completed, compare valid, admin 401 ×2)
 - [x] B1…B7 delivered · Outcome observed on johnviklund.com via live-check `--get-only` (receipts/review-live-check.md: PASS) + `wrangler deployments status` → c082c445 at 100% · out of scope untouched
 - [x] .workflow/ dependency check — only hits are scripts/check-leaks.mjs:23 and its test, which skip the folder (pre-existing, read nothing)
@@ -18,11 +18,11 @@ Checks: npm test 326 pass · 0 fail · 2 skipped · escape-hatch scan: none · e
 ## Resolved
 | Finding | Sev | Title | Disposition | Resolved |
 |---|---|---|---|---|
-| C1-1 | P1 | owner.json allowlist key is untested | fix now | @ 9c8ee13 (cycle 2) |
+| C1-1 | P1 | owner.json allowlist key is untested | fix now | @ 1f63d61 (cycle 2) |
 | C1-2 | P3 | allowlist literal sits inside the loop | defer (stays here) | settled: deferred (cycle 2) |
 
 ## Cycle 2 findings
-Scope: fix diff 5c84e80..6e32468 (code: test/sync-owner.test.mjs +2 only) plus C1-1's class — every deploy-input key has a failing case.
+Scope: fix diff 1e5b2bf..23f6ce5 (code: test/sync-owner.test.mjs +2 only) plus C1-1's class — every deploy-input key has a failing case.
 - C1-1 re-verified: new case rejects with `^Refusing to deploy example content in: owner\.json\.` (anchored, so only owner.json is flagged); `node --test test/sync-owner.test.mjs` 15/15. Reviewer mutant (drop `"owner.json"` from scripts/sync-owner.mjs:31, throwaway worktree, removed) → 1 fail, `Missing expected rejection`. Class: the other five keys failed under cycle 1 mutants; no allowlist code changed since.
 - Fix is test-only: scripts/sync-owner.mjs untouched; no existing case or assertion edited (diff adds 2 lines). No regressions: npm test 326 pass · 0 fail · 2 skipped. Escape-hatch scan: none. .workflow/ check: unchanged (check-leaks skip only).
 - No new findings.

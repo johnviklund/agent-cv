@@ -1,7 +1,7 @@
 Command: workflow execute forkable-cutover
 Created: 2026-10-20
-Base:    307f073
-Inputs:  .workflow/forkable-cutover/receipts/t1-private-handoff.md @ 87fedf0
+Base:    79b9e85
+Inputs:  .workflow/forkable-cutover/receipts/t1-private-handoff.md @ 13a3da4
 Status:  complete
 
 Owner reply: "1a, 2a". T1 copy, AGENTS.md replacement, commit and push are approved; T2 baseline correction to 19 is approved.

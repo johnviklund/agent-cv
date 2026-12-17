@@ -1,6 +1,6 @@
 Command: workflow brainstorm brush-up
 Created: 2026-10-21
-Base:    3734878
+Base:    5dd3fc3
 Inputs:  none
 Status:  done
 

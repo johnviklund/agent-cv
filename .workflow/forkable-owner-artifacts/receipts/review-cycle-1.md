@@ -1,14 +1,14 @@
 # Cycle 1 verification
 
-Reviewed a92f56a against plan base c3d344a on 2026-10-19. GPT-6.1 Sol xhigh performed independent read-only code review; GPT-6 Astra reproduced both findings and ran these checks.
+Reviewed 5efa9b6 against plan base c0f673f on 2026-10-19. GPT-6.1 Sol xhigh performed independent read-only code review; GPT-6 Astra reproduced both findings and ran these checks.
 
 ## Checks
 - `npm run check`: 276 passed, 3 skipped, 0 failed; static checks pass for 10 pages. First sandbox run failed two test files without useful diagnostics; rerun with subprocess access passes.
 - `npm run build`: passes, including tests, Wrangler dry-run and 23-module package validation. No deployment.
 - `AGENT_CV_CHROMIUM_TESTS=1 node --test test/og-image.test.mjs test/cv-pdf.test.mjs`: 11 passed, 0 skipped. John's regenerated card equals his committed card byte for byte.
 - `npm run golden:diff`: passes, nine existing accepted differences, no unlisted difference. No baseline or exceptions edits.
-- Disposable detached worktree at a92f56a, under /tmp without a sibling owner checkout: `npm run bootstrap:data` then `npm run build` pass using Ada's owner and empty manifests.
-- Compared `git show c3d344a:config/{repositories,comparison-evidence}.json` with private commit f2bdbf7: both byte-identical. Private commit 739738e contains the social card migration. Private data/faq.md was already dirty and was not edited or staged.
+- Disposable detached worktree at 5efa9b6, under /tmp without a sibling owner checkout: `npm run bootstrap:data` then `npm run build` pass using Ada's owner and empty manifests.
+- Compared `git show c0f673f:config/{repositories,comparison-evidence}.json` with private commit f2bdbf7: both byte-identical. Private commit 739738e contains the social card migration. Private data/faq.md was already dirty and was not edited or staged.
 - Generated temporary John and fictional Ada PDFs through buildCvPdf, then rendered every page with `pdftoppm -scale-to 1000 -png`: John two pages, Ada one page, no clipping/overlap; owner headings and contacts correct. Inspected committed Ada card: name, headline and ada.example visible.
 - T1 receipt's zero-Chromium check and T2 receipt's pre/post John PDF text parity corroborate the current checks; no browser call was added to the normal check path.
 

@@ -1,7 +1,7 @@
 Command: workflow execute brush-up
 Created: 2026-10-21
-Base: 5fe0bfa
-Inputs: .workflow/brush-up/plan.md @ ef7b4d1
+Base: ca43731
+Inputs: .workflow/brush-up/plan.md @ f422917
 Status: complete
 
 The no-argument CLI now checks all tracked files for the selected owner's email,

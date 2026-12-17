@@ -1,7 +1,7 @@
 Command: workflow plan forkable-owner-loader
 Created: 2026-10-18
-Base:    a0ec9b9
-Inputs:  .workflow/forkable-owner-loader/brainstorm.md @ a0ec9b9
+Base:    0432fba
+Inputs:  .workflow/forkable-owner-loader/brainstorm.md @ 0432fba
 Status:  done
 
 Docs read: none in scope (no PRODUCT.md; design.md untouched: no UI change)
@@ -37,7 +37,7 @@ Accept:
 - [x] CLI `diff` exits 1 and prints the drifted path when a file differs; exits 0 with `Golden diff: empty` when none does (B2)
 Verify: `node --test test/golden.test.mjs` (pre: new file)
 Skills: none
-Status: done @ f3d40da
+Status: done @ 4e8c231
 Writer: Opus 5.5
 
 ### T2 — Owner config schemas, validator and loader
@@ -52,7 +52,7 @@ Accept:
 - [x] `deploy: true` with the fallback, and with `AGENT_CV_OWNER_ROOT` at `examples/owner` → `Refusing to deploy the example owner; set AGENT_CV_OWNER_ROOT` (B6)
 Verify: `node --test test/owner.test.mjs` (pre: new file)
 Skills: none
-Status: done @ ccba344
+Status: done @ c538a81
 Writer: Opus 5.5
 
 ### T3 — John's owner config and golden snapshot in agent-cv-private
@@ -64,7 +64,7 @@ Accept:
 - [x] `npm run golden:diff` right after → exit 0 (B1)
 Verify: `receipt: receipts/t3-golden-capture.md — slug john-viklund · golden file count · diff exit 0 · faq.md still uncommitted` (pre: no receipt)
 Skills: none
-Status: done @ 26365ea
+Status: done @ 9bfd670
 Writer: Opus 5.5
 
 ### T4 — sync:owner and the generated owner module
@@ -80,7 +80,7 @@ Accept:
 - [x] John's checkout after the ticket: `npm run golden:diff` exit 0 and `npm run build` exit 0 (B8)
 Verify: `node --test test/sync-owner.test.mjs && npm run golden:diff` (pre: new file; golden:diff not yet a script)
 Skills: none
-Status: done @ 0a92f92
+Status: done @ c3829d8
 Writer: Opus 5.5
 
 ## Deviations

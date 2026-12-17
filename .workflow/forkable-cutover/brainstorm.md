@@ -1,6 +1,6 @@
 Command: workflow brainstorm forkable-cutover
 Created: 2026-10-20
-Base:    2df6469
+Base:    33042d0
 Inputs:  none
 Status:  done
 

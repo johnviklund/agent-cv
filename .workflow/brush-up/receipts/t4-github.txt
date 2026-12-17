@@ -1,7 +1,7 @@
 Command: workflow execute brush-up
 Created: 2026-10-21
-Base: 050f7b8
-Inputs: .workflow/brush-up/plan.md @ ef7b4d1
+Base: 6729a99
+Inputs: .workflow/brush-up/plan.md @ f422917
 Status: complete
 
 Approval: owner replied approved, 1a to the exact description, homepage and topics.
@@ -11,9 +11,9 @@ Description: Open-source résumé engine with grounded chat, role comparison, an
 homepageUrl: https://johnviklund.com
 Topics: cloudflare-workers, javascript, openai, resume. Count: 4.
 Assertions: exact description, exact homepage and all four approved topics pass.
-T3 pushed SHA: ced78dba1c3821cf2b18ad4b8d3f318fc89c9cf9
+T3 pushed SHA: 0539de2a0912237a43583535bbd39c5ac5f417fe
 CI: completed, success. https://github.com/johnviklund/agent-cv/actions/runs/39562707111
-Latest main CI at readback: completed, success, SHA 050f7b8d52edb67a9f5b91f89a57b0bc2405aa3f
+Latest main CI at readback: completed, success, SHA 6729a997bea1e4c97b95841b36f8f7916d996e4e
 https://github.com/johnviklund/agent-cv/actions/runs/39562840017
 Verification: gh repo view, gh run list and gh run view exit 0; receipt values pass literal checks.
 No code changes or paid operations. No dry-run required for the cheap operator ticket.

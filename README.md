@@ -1,6 +1,10 @@
 # Agent CV
 
-Agent CV is an open-source résumé engine with chat, role comparison, and stable Markdown resources. Visitors ask about an owner's work using reviewed evidence.
+Agent CV is an open-source résumé engine. It turns a résumé into a website where visitors can ask questions and compare a job description with the candidate’s experience.
+
+Try asking **“Which projects show experience building developer tools?”** Or paste a job description to see which requirements the candidate’s work supports and where the résumé leaves gaps. You can also read the résumé and project pages without using chat.
+
+The candidate reviews the source material in Markdown. A Cloudflare Worker uses that material to answer questions and limits how much the site can spend on AI each month. This repository includes the website, the Worker, and a sample profile you can run locally.
 
 Live demo: [johnviklund.com](https://johnviklund.com).
 
